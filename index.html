@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Muebles De La Cruz | Muebles de Melamina a Medida en Lima</title>
-    <meta name="description" content="Muebles De La Cruz: 12 años de experiencia fabricando muebles de melamina a medida en toda Lima. Cocinas integrales, closets, dormitorios, centros de TV y escritorios.">
+    <meta name="description" content="Muebles De La Cruz: 12 años de experiencia fabricando muebles de melamina a medida en toda Lima. Cocinas integrales, closets, escritorios y dormitorios.">
     
-    <!-- Tailwind CSS -->
+    <!-- Tailwind CSS para diseño moderno y adaptable -->
     <script src="https://cdn.tailwindcss.com"></script>
     
     <!-- Iconos FontAwesome -->
@@ -27,149 +27,28 @@
                             light: '#D4A373',
                             DEFAULT: '#A97142',
                             dark: '#5C3A21',
-                        }
+                        },
+                        oscuro: '#18181B'
                     }
                 }
             }
         }
     </script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(to right, rgba(24, 24, 27, 0.92), rgba(24, 24, 27, 0.72)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
 </head>
 <body class="bg-zinc-50 text-zinc-800 antialiased">
-
-    <!-- ===================================================================== -->
-    <!-- ZONA DE FÁCIL ACTUALIZACIÓN (EDITA SOLO AQUÍ TUS FOTOS Y TEXTOS)      -->
-    <!-- ===================================================================== -->
-    <script>
-        const CONFIGURACION_WEB = {
-            whatsapp: "51946027486",
-            fotoPortada: "portada.jpeg", // <-- Cambia aquí el nombre de la foto grande de inicio
-
-            // Lista de tus trabajos (puedes cambiar solo la línea 'imagen:' cuando quieras actualizar)
-            proyectos: [
-                // --- COCINAS ---
-                {
-                    categoria: "cocina",
-                    etiqueta: "Cocinas Integrales",
-                    titulo: "Cocina Nogal con Vitrina Iluminada",
-                    descripcion: "Muebles altos y bajos en melamina nogal oscuro, vitrina con vidrio y luz LED cálida.",
-                    imagen: "cocina-nogal-marmol.jpeg"
-                },
-                {
-                    categoria: "cocina",
-                    etiqueta: "Cocinas Integrales",
-                    titulo: "Cocina Integral Madera y Barra",
-                    descripcion: "Reposteros altos de gran capacidad, muebles bajos, barra desayunadora y repisa.",
-                    imagen: "cocina-madera-barra.jpeg"
-                },
-                {
-                    categoria: "cocina",
-                    etiqueta: "Cocinas Integrales",
-                    titulo: "Cocina Moderna Rojo Brillante y Negro",
-                    descripcion: "Diseño contemporáneo con vitrina, botellero organizador y cenefa superior con luminarias.",
-                    imagen: "cocina-roja-negra.jpeg"
-                },
-                {
-                    categoria: "cocina",
-                    etiqueta: "Cocinas Integrales",
-                    titulo: "Cocina Blanca y Tono Cedro",
-                    descripcion: "Reposteros superiores blancos con nichos abiertos y muebles bajos con tiradores perfilados.",
-                    imagen: "cocina-blanca-cedro.jpeg"
-                },
-                {
-                    categoria: "cocina",
-                    etiqueta: "Cocinas Integrales",
-                    titulo: "Cocina en L Gris y Madera Clara",
-                    descripcion: "Doble nivel de reposteros altos, puertas con vidrio, iluminación bajo mueble y cajonera.",
-                    imagen: "cocina-gris-vitrina.jpeg"
-                },
-
-                // --- DORMITORIOS Y CLOSETS ---
-                {
-                    categoria: "dormitorio",
-                    etiqueta: "Dormitorios y Closets",
-                    titulo: "Dormitorio Completo con Closet y LED",
-                    descripcion: "Closet empotrado con puertas de espejo, puente aéreo sobre cama, repisas y veladores.",
-                    imagen: "dormitorio-completo-led.jpeg"
-                },
-                {
-                    categoria: "dormitorio",
-                    etiqueta: "Dormitorios y Closets",
-                    titulo: "Closet Empotrado Blanco Piso a Techo",
-                    descripcion: "Amplio ropero con maleteros superiores, puertas batientes y cinco cajones exteriores.",
-                    imagen: "closet-blanco-empotrado.jpeg"
-                },
-                {
-                    categoria: "dormitorio",
-                    etiqueta: "Dormitorios y Closets",
-                    titulo: "Closet Corredizo y Módulo a Medida",
-                    descripcion: "Combinación de puerta corrediza en madera texturizada con módulo blanco y rosa.",
-                    imagen: "closet-corredizo-rosa.jpeg"
-                },
-
-                // --- CENTROS DE TV ---
-                {
-                    categoria: "tv",
-                    etiqueta: "Centros de Entretenimiento",
-                    titulo: "Centro de TV Madera con Vitrinas LED",
-                    descripcion: "Panel alistonado, repisa superior iluminada y vitrinas laterales con puertas de vidrio.",
-                    imagen: "tv-madera-led.jpeg"
-                },
-                {
-                    categoria: "tv",
-                    etiqueta: "Centros de Entretenimiento",
-                    titulo: "Mueble de TV Bajo Escalera con LED",
-                    descripcion: "Diseño fabricado exactamente al ángulo de la escalera con luz cálida, cajones y repisas.",
-                    imagen: "tv-escalera-led.jpeg"
-                },
-                {
-                    categoria: "tv",
-                    etiqueta: "Centros de Entretenimiento",
-                    titulo: "Panel Nogal y Mueble Flotante Blanco",
-                    descripcion: "Respaldo de madera nogal con repisa superior y consola flotante inferior minimalista.",
-                    imagen: "tv-nogal-blanco.jpeg"
-                },
-                {
-                    categoria: "tv",
-                    etiqueta: "Centros de Entretenimiento",
-                    titulo: "Centro de TV Amplio Gris y Madera",
-                    descripcion: "Estructura completa de pared con repisas laterales, cajones bajos y espacio para equipos.",
-                    imagen: "tv-gris-madera.jpeg"
-                },
-                {
-                    categoria: "tv",
-                    etiqueta: "Centros de Entretenimiento",
-                    titulo: "Centro de TV Flotante Rojo con Vitrinas",
-                    descripcion: "Mueble suspendido con cajones, nichos centrales y dos vitrinas laterales con vidrio.",
-                    imagen: "tv-rojo-vitrinas.jpeg"
-                },
-
-                // --- ESCRITORIOS Y MÓDULOS ---
-                {
-                    categoria: "escritorio",
-                    etiqueta: "Escritorios y Estudio",
-                    titulo: "Zona de Estudio Blanco y Verde",
-                    descripcion: "Escritorio con cajón y repisas, silla a medida y estante organizador vertical de 3 niveles.",
-                    imagen: "escritorio-verde.jpeg"
-                },
-                {
-                    categoria: "escritorio",
-                    etiqueta: "Escritorios y Estudio",
-                    titulo: "Escritorio y Estante Blanco y Rosa",
-                    descripcion: "Módulo compacto con cajón, puerta y repisas laterales junto a estante vertical.",
-                    imagen: "escritorio-rosado.jpeg"
-                }
-            ]
-        };
-    </script>
-    <!-- ===================================================================== -->
-    <!-- FIN DE LA ZONA DE EDICIÓN                                             -->
-    <!-- ===================================================================== -->
-
 
     <!-- BARRA DE NAVEGACIÓN -->
     <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md border-b border-zinc-200 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
                 <a href="#" class="flex items-center gap-3">
                     <div class="w-10 h-10 bg-madera-dark text-white rounded-lg flex items-center justify-center font-extrabold text-xl shadow">
                         DC
@@ -180,13 +59,15 @@
                     </div>
                 </a>
 
+                <!-- Menú Desktop -->
                 <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-zinc-600">
                     <a href="#inicio" class="hover:text-madera transition">Inicio</a>
                     <a href="#servicios" class="hover:text-madera transition">Especialidades</a>
-                    <a href="#catalogo" class="hover:text-madera transition">Trabajos Realizados</a>
+                    <a href="#catalogo" class="hover:text-madera transition">Catálogo</a>
                     <a href="#proceso" class="hover:text-madera transition">Cómo trabajamos</a>
                 </nav>
 
+                <!-- Botón CTA Header -->
                 <div class="flex items-center gap-3">
                     <a href="https://wa.me/51931098086?text=Hola%20Muebles%20De%20La%20Cruz,%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n." 
                        target="_blank" 
@@ -201,7 +82,7 @@
     </header>
 
     <!-- PORTADA PRINCIPAL (HERO) -->
-    <section id="inicio" class="pt-32 pb-20 md:pt-44 md:pb-32 text-white bg-zinc-900 bg-cover bg-center" style="background-image: linear-gradient(to right, rgba(24, 24, 27, 0.92), rgba(24, 24, 27, 0.68)), url('portada.jpeg');">
+    <section id="inicio" class="hero-bg pt-32 pb-20 md:pt-44 md:pb-32 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-2xl">
                 <div class="inline-flex items-center gap-2 bg-madera/20 border border-madera/40 text-amber-200 px-4 py-1.5 rounded-full text-sm font-semibold mb-6">
@@ -212,7 +93,7 @@
                     Diseñamos y fabricamos tus muebles de melamina <span class="text-madera-light">a medida</span>.
                 </h1>
                 <p class="text-lg text-zinc-300 mb-8 leading-relaxed">
-                    Transformamos tu hogar u oficina con acabados de primera calidad, iluminación LED, herrajes resistentes y aprovechamiento total de tus espacios. <strong>Atendemos en todos los distritos de Lima.</strong>
+                    Transformamos tu hogar u oficina con acabados de primera calidad, herrajes resistentes y aprovechamiento total de tus espacios. <strong>Atendemos en todos los distritos de Lima.</strong>
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="https://wa.me/51931098086?text=Hola%20Muebles%20De%20La%20Cruz,%20quisiera%20cotizar%20un%20mueble%20a%20medida." 
@@ -223,7 +104,7 @@
                     </a>
                     <a href="#catalogo" 
                        class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white px-8 py-4 rounded-xl font-semibold text-center text-base transition">
-                        Ver Trabajos Realizados
+                        Ver Proyectos y Diseños
                     </a>
                 </div>
 
@@ -256,62 +137,169 @@
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Tarjeta 1 -->
                 <div class="bg-zinc-50 p-7 rounded-2xl border border-zinc-200 hover:border-madera transition group">
                     <div class="w-12 h-12 bg-amber-100 text-madera-dark rounded-xl flex items-center justify-center text-xl mb-5 group-hover:bg-madera group-hover:text-white transition">
                         <i class="fas fa-utensils"></i>
                     </div>
                     <h3 class="text-xl font-bold text-zinc-900 mb-2">Cocinas Integrales</h3>
-                    <p class="text-zinc-600 text-sm leading-relaxed">Reposteros altos y bajos, barras, vitrinas, alacenas y distribución a medida con herrajes resistentes.</p>
+                    <p class="text-zinc-600 text-sm leading-relaxed">Reposteros altos y bajos, islas, alacenas y muebles resistentes a la humedad con bisagras de cierre suave.</p>
                 </div>
 
+                <!-- Tarjeta 2 -->
                 <div class="bg-zinc-50 p-7 rounded-2xl border border-zinc-200 hover:border-madera transition group">
                     <div class="w-12 h-12 bg-amber-100 text-madera-dark rounded-xl flex items-center justify-center text-xl mb-5 group-hover:bg-madera group-hover:text-white transition">
                         <i class="fas fa-door-closed"></i>
                     </div>
-                    <h3 class="text-xl font-bold text-zinc-900 mb-2">Dormitorios y Closets</h3>
-                    <p class="text-zinc-600 text-sm leading-relaxed">Closets empotrados de piso a techo, puertas corredizas o con espejo, puentes aéreos y veladores.</p>
+                    <h3 class="text-xl font-bold text-zinc-900 mb-2">Closets y Roperos</h3>
+                    <p class="text-zinc-600 text-sm leading-relaxed">Closets empotrados, walk-in closets, puertas corredizas o batientes, cajoneras y zapateras optimizadas.</p>
                 </div>
 
-                <div class="bg-zinc-50 p-7 rounded-2xl border border-zinc-200 hover:border-madera transition group">
-                    <div class="w-12 h-12 bg-amber-100 text-madera-dark rounded-xl flex items-center justify-center text-xl mb-5 group-hover:bg-madera group-hover:text-white transition">
-                        <i class="fas fa-tv"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-zinc-900 mb-2">Centros de TV</h3>
-                    <p class="text-zinc-600 text-sm leading-relaxed">Paneles decorativos, muebles flotantes, diseños bajo escalera e iluminación LED cálida integrada.</p>
-                </div>
-
+                <!-- Tarjeta 3 -->
                 <div class="bg-zinc-50 p-7 rounded-2xl border border-zinc-200 hover:border-madera transition group">
                     <div class="w-12 h-12 bg-amber-100 text-madera-dark rounded-xl flex items-center justify-center text-xl mb-5 group-hover:bg-madera group-hover:text-white transition">
                         <i class="fas fa-laptop-house"></i>
                     </div>
-                    <h3 class="text-xl font-bold text-zinc-900 mb-2">Escritorios y Estudio</h3>
-                    <p class="text-zinc-600 text-sm leading-relaxed">Escritorios a medida, estantes organizadores y estaciones de trabajo para hogar, niños u oficina.</p>
+                    <h3 class="text-xl font-bold text-zinc-900 mb-2">Escritorios y Oficina</h3>
+                    <p class="text-zinc-600 text-sm leading-relaxed">Escritorios ejecutivos, setups gamer, libreros flotantes y estaciones de trabajo cómodas para hogar o empresa.</p>
+                </div>
+
+                <!-- Tarjeta 4 -->
+                <div class="bg-zinc-50 p-7 rounded-2xl border border-zinc-200 hover:border-madera transition group">
+                    <div class="w-12 h-12 bg-amber-100 text-madera-dark rounded-xl flex items-center justify-center text-xl mb-5 group-hover:bg-madera group-hover:text-white transition">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-zinc-900 mb-2">Dormitorios y Sala</h3>
+                    <p class="text-zinc-600 text-sm leading-relaxed">Cabeceras de cama, veladores, cómodas, centros de entretenimiento para TV y muebles auxiliares.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CATÁLOGO REAL CON FILTROS -->
+    <!-- CATÁLOGO CON FILTROS -->
     <section id="catalogo" class="py-20 bg-zinc-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
                 <div>
-                    <span class="text-madera font-bold text-sm uppercase tracking-wider">Portafolio Real</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900 mt-2">Trabajos fabricados por nosotros</h2>
+                    <span class="text-madera font-bold text-sm uppercase tracking-wider">Portafolio de Referencia</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900 mt-2">Diseños que fabricamos</h2>
                 </div>
 
                 <!-- Botones de Filtro -->
                 <div class="flex flex-wrap gap-2" id="filtros">
-                    <button onclick="filtrar('todos', this)" class="filtro-btn bg-zinc-900 text-white px-4 py-2 rounded-lg text-sm font-semibold transition">Todos</button>
+                    <button onclick="filtrar('todos', this)" class="filtro-btn active bg-zinc-900 text-white px-4 py-2 rounded-lg text-sm font-semibold transition">Todos</button>
                     <button onclick="filtrar('cocina', this)" class="filtro-btn bg-white text-zinc-700 hover:bg-zinc-200 px-4 py-2 rounded-lg text-sm font-semibold transition">Cocinas</button>
-                    <button onclick="filtrar('dormitorio', this)" class="filtro-btn bg-white text-zinc-700 hover:bg-zinc-200 px-4 py-2 rounded-lg text-sm font-semibold transition">Dormitorios y Closets</button>
-                    <button onclick="filtrar('tv', this)" class="filtro-btn bg-white text-zinc-700 hover:bg-zinc-200 px-4 py-2 rounded-lg text-sm font-semibold transition">Centros de TV</button>
-                    <button onclick="filtrar('escritorio', this)" class="filtro-btn bg-white text-zinc-700 hover:bg-zinc-200 px-4 py-2 rounded-lg text-sm font-semibold transition">Escritorios</button>
+                    <button onclick="filtrar('closet', this)" class="filtro-btn bg-white text-zinc-700 hover:bg-zinc-200 px-4 py-2 rounded-lg text-sm font-semibold transition">Closets y Dormitorio</button>
+                    <button onclick="filtrar('escritorio', this)" class="filtro-btn bg-white text-zinc-700 hover:bg-zinc-200 px-4 py-2 rounded-lg text-sm font-semibold transition">Escritorios y Sala</button>
                 </div>
             </div>
 
-            <!-- Grilla donde se cargan automáticamente los proyectos de CONFIGURACION_WEB -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="galeria-muebles"></div>
+            <!-- Grilla de Muebles -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="galeria-muebles">
+                
+                <!-- Item 1: Cocina -->
+                <div class="proyecto-card bg-white rounded-2xl overflow-hidden shadow-sm border border-zinc-200 flex flex-col" data-categoria="cocina">
+                    <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" alt="Cocina integral moderna de melamina" class="h-60 w-full object-cover">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-madera">Cocina</span>
+                            <h3 class="text-xl font-bold text-zinc-900 mt-1">Cocina Integral Moderna</h3>
+                            <p class="text-zinc-600 text-sm mt-2">Reposteros altos y bajos con distribución ergonómica, correderas telescópicas y acabado texturizado.</p>
+                        </div>
+                        <a href="https://wa.me/51931098086?text=Hola%20Muebles%20De%20La%20Cruz,%20me%20interesa%20cotizar%20una%20Cocina%20Integral%20a%20medida." 
+                           target="_blank" 
+                           class="mt-6 w-full bg-zinc-900 hover:bg-madera text-white py-3 rounded-xl font-semibold text-sm text-center transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp"></i> Cotizar este estilo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item 2: Closet -->
+                <div class="proyecto-card bg-white rounded-2xl overflow-hidden shadow-sm border border-zinc-200 flex flex-col" data-categoria="closet">
+                    <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80" alt="Closet empotrado de melamina" class="h-60 w-full object-cover">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-madera">Closets y Dormitorio</span>
+                            <h3 class="text-xl font-bold text-zinc-900 mt-1">Closet Empotrado de Piso a Techo</h3>
+                            <p class="text-zinc-600 text-sm mt-2">Divisiones internas personalizadas para colgar ropa, cajones profundos y maletero superior.</p>
+                        </div>
+                        <a href="https://wa.me/51931098086?text=Hola%20Muebles%20De%20La%20Cruz,%20me%20interesa%20cotizar%20un%20Closet%20a%20medida." 
+                           target="_blank" 
+                           class="mt-6 w-full bg-zinc-900 hover:bg-madera text-white py-3 rounded-xl font-semibold text-sm text-center transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp"></i> Cotizar este estilo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item 3: Escritorio -->
+                <div class="proyecto-card bg-white rounded-2xl overflow-hidden shadow-sm border border-zinc-200 flex flex-col" data-categoria="escritorio">
+                    <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=800&q=80" alt="Escritorio de melamina para oficina o casa" class="h-60 w-full object-cover">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-madera">Escritorios y Sala</span>
+                            <h3 class="text-xl font-bold text-zinc-900 mt-1">Escritorio Home Office con Repisas</h3>
+                            <p class="text-zinc-600 text-sm mt-2">Amplia superficie de trabajo, pasacables ocultos y cajonera lateral con llave.</p>
+                        </div>
+                        <a href="https://wa.me/51931098086?text=Hola%20Muebles%20De%20La%20Cruz,%20me%20interesa%20cotizar%20un%20Escritorio%20a%20medida." 
+                           target="_blank" 
+                           class="mt-6 w-full bg-zinc-900 hover:bg-madera text-white py-3 rounded-xl font-semibold text-sm text-center transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp"></i> Cotizar este estilo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item 4: Dormitorio -->
+                <div class="proyecto-card bg-white rounded-2xl overflow-hidden shadow-sm border border-zinc-200 flex flex-col" data-categoria="closet">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" alt="Juego de dormitorio en melamina" class="h-60 w-full object-cover">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-madera">Closets y Dormitorio</span>
+                            <h3 class="text-xl font-bold text-zinc-900 mt-1">Cabecera, Veladores y Cómoda</h3>
+                            <p class="text-zinc-600 text-sm mt-2">Conjunto armonioso en tonos madera cálida y blanco mate, fabricado según el tamaño de tu cama.</p>
+                        </div>
+                        <a href="https://wa.me/51931098086?text=Hola%20Muebles%20De%20La%20Cruz,%20me%20interesa%20cotizar%20muebles%20de%20Dormitorio." 
+                           target="_blank" 
+                           class="mt-6 w-full bg-zinc-900 hover:bg-madera text-white py-3 rounded-xl font-semibold text-sm text-center transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp"></i> Cotizar este estilo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item 5: Centro de TV -->
+                <div class="proyecto-card bg-white rounded-2xl overflow-hidden shadow-sm border border-zinc-200 flex flex-col" data-categoria="escritorio">
+                    <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=800&q=80" alt="Centro de entretenimiento para TV" class="h-60 w-full object-cover">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-madera">Escritorios y Sala</span>
+                            <h3 class="text-xl font-bold text-zinc-900 mt-1">Centro de Entretenimiento TV</h3>
+                            <p class="text-zinc-600 text-sm mt-2">Panel flotante para televisor con repisas decorativas y mueble inferior para consolas.</p>
+                        </div>
+                        <a href="https://wa.me/51931098086?text=Hola%20Muebles%20De%20La%20Cruz,%20me%20interesa%20cotizar%20un%20Centro%20de%20Entretenimiento%20TV." 
+                           target="_blank" 
+                           class="mt-6 w-full bg-zinc-900 hover:bg-madera text-white py-3 rounded-xl font-semibold text-sm text-center transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp"></i> Cotizar este estilo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item 6: Cocina en L -->
+                <div class="proyecto-card bg-white rounded-2xl overflow-hidden shadow-sm border border-zinc-200 flex flex-col" data-categoria="cocina">
+                    <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=800&q=80" alt="Cocina en L con barra" class="h-60 w-full object-cover">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-madera">Cocina</span>
+                            <h3 class="text-xl font-bold text-zinc-900 mt-1">Cocina en L con Barra Auxiliar</h3>
+                            <p class="text-zinc-600 text-sm mt-2">Ideal para departamentos y casas modernas, maximizando cada esquina disponible.</p>
+                        </div>
+                        <a href="https://wa.me/51931098086?text=Hola%20Muebles%20De%20La%20Cruz,%20me%20interesa%20cotizar%20una%20Cocina%20en%20L." 
+                           target="_blank" 
+                           class="mt-6 w-full bg-zinc-900 hover:bg-madera text-white py-3 rounded-xl font-semibold text-sm text-center transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp"></i> Cotizar este estilo
+                        </a>
+                    </div>
+                </div>
+
+            </div>
         </div>
     </section>
 
@@ -400,38 +388,10 @@
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <!-- MOTOR AUTOMÁTICO DE GALERÍA Y FILTROS -->
+    <!-- SCRIPT PARA FILTRAR EL CATÁLOGO -->
     <script>
-        // Aplicar foto de portada desde CONFIGURACION_WEB
-        const portada = document.getElementById('inicio');
-        portada.style.backgroundImage = `linear-gradient(to right, rgba(24, 24, 27, 0.92), rgba(24, 24, 27, 0.68)), url('${CONFIGURACION_WEB.fotoPortada}')`;
-
-        // Dibujar tarjetas automáticamente desde CONFIGURACION_WEB
-        const contenedor = document.getElementById('galeria-muebles');
-        CONFIGURACION_WEB.proyectos.forEach(item => {
-            const mensajeWsp = encodeURIComponent(`Hola Muebles De La Cruz, me interesa cotizar un proyecto como: ${item.titulo}.`);
-            const tarjeta = `
-                <div class="proyecto-card bg-white rounded-2xl overflow-hidden shadow-sm border border-zinc-200 flex flex-col" data-categoria="${item.categoria}">
-                    <img src="${item.imagen}" alt="${item.titulo}" class="h-64 w-full object-cover">
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <span class="text-xs font-bold uppercase tracking-wider text-madera">${item.etiqueta}</span>
-                            <h3 class="text-xl font-bold text-zinc-900 mt-1">${item.titulo}</h3>
-                            <p class="text-zinc-600 text-sm mt-2">${item.descripcion}</p>
-                        </div>
-                        <a href="https://wa.me/${CONFIGURACION_WEB.whatsapp}?text=${mensajeWsp}" 
-                           target="_blank" 
-                           class="mt-6 w-full bg-zinc-900 hover:bg-madera text-white py-3 rounded-xl font-semibold text-sm text-center transition flex items-center justify-center gap-2">
-                            <i class="fab fa-whatsapp"></i> Cotizar este estilo
-                        </a>
-                    </div>
-                </div>
-            `;
-            contenedor.innerHTML += tarjeta;
-        });
-
-        // Función de filtrado por categoría
         function filtrar(categoria, boton) {
+            // Actualizar estilo de botones
             document.querySelectorAll('.filtro-btn').forEach(btn => {
                 btn.classList.remove('bg-zinc-900', 'text-white');
                 btn.classList.add('bg-white', 'text-zinc-700');
@@ -439,6 +399,7 @@
             boton.classList.remove('bg-white', 'text-zinc-700');
             boton.classList.add('bg-zinc-900', 'text-white');
 
+            // Filtrar tarjetas
             const tarjetas = document.querySelectorAll('.proyecto-card');
             tarjetas.forEach(tarjeta => {
                 if (categoria === 'todos' || tarjeta.getAttribute('data-categoria') === categoria) {
